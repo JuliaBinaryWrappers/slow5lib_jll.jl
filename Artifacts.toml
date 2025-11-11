@@ -1,0 +1,135 @@
+[[slow5lib]]
+arch = "aarch64"
+git-tree-sha1 = "5686eaf4d8a32920de321143e3b403dca76d2f2a"
+os = "macos"
+
+    [[slow5lib.download]]
+    sha256 = "99e3bedcfaf2c0855227c9d9c3513340ee050b59a299d0c90c8d2f15947a0182"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.aarch64-apple-darwin.tar.gz"
+[[slow5lib]]
+arch = "aarch64"
+git-tree-sha1 = "64123b1d374363f9ad8dfb93a72efb6bf9d398ff"
+libc = "glibc"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "afcb187149c31144f93c78906c26223f0525f0b00f9adcbdef9326ecf382ed94"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.aarch64-linux-gnu.tar.gz"
+[[slow5lib]]
+arch = "aarch64"
+git-tree-sha1 = "4f02286f0f69eadb29698fb9ed11d702372b44d4"
+libc = "musl"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "c749b7fc735ac158674a2ed9db48c82e75e6802cf8bf0657f050b5ce72dc408b"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.aarch64-linux-musl.tar.gz"
+[[slow5lib]]
+arch = "aarch64"
+git-tree-sha1 = "7723efd81b541ef86a9986dfde922b695df8525f"
+os = "freebsd"
+
+    [[slow5lib.download]]
+    sha256 = "12bbeca067f3c2ce31536598463fae19c0c96a9d250e541d5cd853b47010af22"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.aarch64-unknown-freebsd.tar.gz"
+[[slow5lib]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "a31268947aa6ff17b3d4ccfaf6eed0f68079e9c9"
+libc = "glibc"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "7ca5967fff484b1bc036c7ebcfb5a3b5bde7fe4414de349ae70c0ddc16eb0070"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.armv6l-linux-gnueabihf.tar.gz"
+[[slow5lib]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "30e7e12aeef617b05f601445f02748d47af59a59"
+libc = "musl"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "e3796467d5d5dca769d56ca5c21b7e117c549884a1457569f92d868fe40184ce"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.armv6l-linux-musleabihf.tar.gz"
+[[slow5lib]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "e6072ca7691411ae45b23ca69eb20b73fcf3326c"
+libc = "glibc"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "8813e8ba1ac53c6c91b7dc68759fb54e2c2d677147fff323c2271f3c1e0a0f33"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.armv7l-linux-gnueabihf.tar.gz"
+[[slow5lib]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "2e1a348e365457b11fc69048afdce76266e92de3"
+libc = "musl"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "59d3484142eed0820737b9c166bc9b6940cbb2e218b672be0bb215e563f67e7d"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.armv7l-linux-musleabihf.tar.gz"
+[[slow5lib]]
+arch = "i686"
+git-tree-sha1 = "6140b0420d3109140a84a2192420274d3d3e5ae5"
+libc = "glibc"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "cca02076dd2d7f00002fdbd2accbc4bea0f987f63917c4c639ca5ea4373b4d3d"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.i686-linux-gnu.tar.gz"
+[[slow5lib]]
+arch = "i686"
+git-tree-sha1 = "43dec6848b3cf9e7b425136bff005a6df7a192bd"
+libc = "musl"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "3dcd1e309ef75ec53c7a0db41581cdd7e08b9129e78cfc77989af6447f3d47de"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.i686-linux-musl.tar.gz"
+[[slow5lib]]
+arch = "powerpc64le"
+git-tree-sha1 = "96427db24dbcbed057ade8d6a960e8923247f260"
+libc = "glibc"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "cfe1d9cea4e4a1f9118a0ae059b5f46ddda49981db98880aaf6535b850a30ef7"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.powerpc64le-linux-gnu.tar.gz"
+[[slow5lib]]
+arch = "x86_64"
+git-tree-sha1 = "f2256545d6f896be3d3892c234cfa2c37b0d4cde"
+os = "macos"
+
+    [[slow5lib.download]]
+    sha256 = "4e72ac5b607807eaecbcc164482cf7199847231c6c9355bb82c6c88d7f5e14a2"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.x86_64-apple-darwin.tar.gz"
+[[slow5lib]]
+arch = "x86_64"
+git-tree-sha1 = "5869fff140f3e84cf88202d4cb049d11c4d67edb"
+libc = "glibc"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "5b42eb0ab679364da6cbe0c6cb35d1802ec3d98d99b7bfe7fa38d5aa823b6409"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.x86_64-linux-gnu.tar.gz"
+[[slow5lib]]
+arch = "x86_64"
+git-tree-sha1 = "1ef55c201d1f8dd2ac1b2cf4ade29c763c5264c4"
+libc = "musl"
+os = "linux"
+
+    [[slow5lib.download]]
+    sha256 = "dd87250d26cec56a1b0eb02131476d223270c1ab219f8e069e49ed81ff303e0e"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.x86_64-linux-musl.tar.gz"
+[[slow5lib]]
+arch = "x86_64"
+git-tree-sha1 = "ccad01161a0f7cd82b04e30b9c4dbe4df455cf64"
+os = "freebsd"
+
+    [[slow5lib.download]]
+    sha256 = "132651a7035e68474b8e23e58b622e451bc5bb5dbeaa0e6324037e6e392a3b62"
+    url = "https://github.com/JuliaBinaryWrappers/slow5lib_jll.jl/releases/download/slow5lib-v1.3.1+0/slow5lib.v1.3.1.x86_64-unknown-freebsd.tar.gz"
